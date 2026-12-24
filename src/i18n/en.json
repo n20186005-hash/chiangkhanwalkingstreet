@@ -9,7 +9,7 @@
     "search": "Search",
     "searchPlaceholder": "Search content…"
   },
-  "brand": { "name": "Chiang Khan Walking Street", "tagline": "Non-profit Educational Platform · Discover the Century-Old Street" },
+  "brand": { "name": "Chiang Khan Walking Street", "tagline": "Independent Travel Guide · Discover the Century-Old Street" },
   "nav": { "home": "Home", "guide": "Guide", "map": "Map" },
   "headings": {
     "overview": "Overview",
@@ -55,11 +55,11 @@
     "ratingSource": "Rating source"
   },
   "hero": { "openLabel": "Opening hours", "locatedLabel": "Located", "legendLabel": "In a word", "guideYear": "2026 Visitor Guide" },
-  "home": { "title": "Explore Chiang Khan Walking Street", "subtitle": "Non-profit Educational Platform · Authentic History and Culture", "byCountry": "Browse", "popular": "Popular Content" },
+  "home": { "title": "Explore Chiang Khan Walking Street", "subtitle": "Independent Travel Guide · Authentic History and Culture", "byCountry": "Browse", "popular": "Popular Content" },
   "sections": { "transport": "Transport", "bestTime": "Best time", "food": "Food", "routes": "Routes", "nearby": "Nearby", "hours": "Hours", "photography": "Photography" },
   "map": { "openStreet": "OpenStreetMap preview", "googleMaps": "Google Maps", "embedNote": "Interactive map — tap to open in Google Maps for directions." },
   "footer": {
-    "nonprofit": "This website is an independent, non-profit visitor information project. We are not affiliated with any government agency or official organization.",
+    "nonprofit": "This website is an independent visitor information project. We are not affiliated with any government agency or official organization.",
     "dataSource": "Data Source: The attraction information cited on this site is verified against public data from the Tourism Authority of Thailand (TAT), Loei Province, and Chiang Khan District, and does not contain any commercial recommendations.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
@@ -101,7 +101,7 @@
   "sourcesMeta": {
     "ratingNote": "Rating and review count are sourced from Google Maps, retrieved October 2026.",
     "lastUpdated": "Last updated",
-    "externalNote": "This is an independent, non-profit visitor information project; all cited public sources are credited accordingly."
+    "externalNote": "This is an independent visitor information project; all cited public sources are credited accordingly."
   },
   "weather": {
     "subtitle": "Current conditions, a 7-day outlook, and plain-language advice on what to wear, how to plan the day and what to carry.",

@@ -179,7 +179,7 @@ export const attractions: Attraction[] = [
     },
 
     preservation: {
-      zh: '面对旅游业的冲击，清刊原住民主动发起了“慢城”保护运动。社区制定了严格的木屋修缮规范，禁止破坏原有立面；同时实施主街车辆限行，以保护脆弱的百年木结构。作为非盈利机构，我们呼吁访客尊重当地的生活节奏，支持在地小微商户，共同践行可持续旅游（Sustainable Tourism）的理念。',
+      zh: '面对旅游业的冲击，清刊原住民主动发起了“慢城”保护运动。社区制定了严格的木屋修缮规范，禁止破坏原有立面；同时实施主街车辆限行，以保护脆弱的百年木结构。作为独立旅行指南，我们呼吁访客尊重当地的生活节奏，支持在地小微商户，共同践行可持续旅游（Sustainable Tourism）的理念。',
       en: 'Facing the impact of tourism, indigenous Chiang Khan residents initiated a "Slow Town" preservation movement. The community established strict guidelines for wooden house repairs, prohibiting alterations to original facades, and implemented vehicle restrictions on the main street to protect the fragile century-old structures. We urge visitors to respect the local pace of life, support local micro-businesses, and practice sustainable tourism.',
       th: 'เมื่อเผชิญกับผลกระทบจากการท่องเที่ยว ชาวเชียงคานพื้นเมืองได้ริเริ่มการเคลื่อนไหวเพื่อการอนุรักษ์ "เมืองช้า" ชุมชนได้กำหนดแนวทางที่เข้มงวดในการซ่อมแซมบ้านไม้ ห้ามดัดแปลงส่วนหน้าอาคารเดิม และจำกัดยานพาหนะบนถนนสายหลักเพื่อปกป้องโครงสร้างไม้อายุร้อยปีที่เปราะบาง เราขอเรียกร้องให้ผู้มาเยือนเคารพจังหวะชีวิตในท้องถิ่น สนับสนุนธุรกิจรายย่อย และร่วมกันปฏิบัติตามแนวทางการท่องเที่ยวอย่างยั่งยืน',
     },

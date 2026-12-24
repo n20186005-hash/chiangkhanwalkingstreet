@@ -9,7 +9,7 @@
     "search": "搜索",
     "searchPlaceholder": "搜索内容…"
   },
-  "brand": { "name": "清刊步行街", "tagline": "非盈利景点科普平台 · 深入探索百年木街" },
+  "brand": { "name": "清刊步行街", "tagline": "独立景点指南 · 深入探索百年木街" },
   "nav": { "home": "首页", "guide": "指南", "map": "地图" },
   "headings": {
     "overview": "景点简介",
@@ -55,11 +55,11 @@
     "ratingSource": "评分来源"
   },
   "hero": { "openLabel": "开放时间", "locatedLabel": "位置", "legendLabel": "一句话", "guideYear": "2026 游览指南" },
-  "home": { "title": "探索清刊百年木街", "subtitle": "非盈利科普网站 · 呈现真实的历史与文化", "byCountry": "景点浏览", "popular": "热门内容" },
+  "home": { "title": "探索清刊百年木街", "subtitle": "独立旅游指南 · 呈现真实的历史与文化", "byCountry": "景点浏览", "popular": "热门内容" },
   "sections": { "transport": "交通", "bestTime": "最佳时间", "food": "美食", "routes": "路线", "nearby": "周边", "hours": "开放时间", "photography": "摄影" },
   "map": { "openStreet": "OpenStreetMap 预览", "googleMaps": "Google Maps", "embedNote": "交互地图——点击可在 Google Maps 中查看路线。" },
   "footer": {
-    "nonprofit": "本网站是一个独立的非营利游客信息项目。我们与任何政府机构或官方组织均无隶属关系。",
+    "nonprofit": "本网站是一个独立游客信息项目。我们与任何政府机构或官方组织均无隶属关系。",
     "dataSource": "数据源 · Data Source：本站引用的景点信息，均对照考证自泰国国家旅游局（TAT）、黎府与清刊县公开资料，不含任何商业性推荐。",
     "privacy": "隐私政策",
     "terms": "服务条款",
@@ -101,7 +101,7 @@
   "sourcesMeta": {
     "ratingNote": "评分与评价数取自 Google Maps，采集时间：2026 年 10 月。",
     "lastUpdated": "最后更新",
-    "externalNote": "本站为独立的非营利游客信息项目，所有引用的公开资料均已注明来源。"
+    "externalNote": "本站为独立游客信息项目，所有引用的公开资料均已注明来源。"
   },
   "weather": {
     "subtitle": "当前实况、未来 7 日趋势，以及直接可执行的建议：穿什么、怎么安排、带什么。",
